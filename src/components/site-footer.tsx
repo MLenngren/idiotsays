@@ -4,8 +4,9 @@ import CurrentYear from "@/components/current-year";
 
 export default function SiteFooter() {
   return (
-    <footer className="border-t border-white/10">
-      <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-10 sm:flex-row sm:items-center sm:justify-between">
+    <footer className="relative">
+      <div className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-[color:var(--accent)] via-white/10 to-transparent" />
+      <div className="mx-auto flex max-w-6xl flex-col gap-4 px-4 py-8 sm:flex-row sm:items-center sm:justify-between">
         <p className="text-sm text-neutral-400">
           © <CurrentYear /> idiot says. Built with questionable judgment.
         </p>
@@ -18,6 +19,9 @@ export default function SiteFooter() {
             className="text-neutral-400 transition hover:text-neutral-200"
           >
             Tools
+          </Link>
+          <Link href="#top" className="text-neutral-400 transition hover:text-neutral-200">
+            ↑ Back to top
           </Link>
         </nav>
       </div>

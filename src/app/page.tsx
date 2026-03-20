@@ -97,146 +97,161 @@ export default function Home() {
       <section className="relative overflow-hidden">
         <div
           aria-hidden="true"
-          className="pointer-events-none absolute inset-0 bg-[radial-gradient(1200px_600px_at_20%_10%,rgba(249,115,22,0.22),transparent_60%),radial-gradient(900px_450px_at_85%_30%,rgba(168,85,247,0.20),transparent_55%)]"
+	          className="pointer-events-none absolute inset-0 bg-[radial-gradient(1200px_600px_at_20%_10%,rgba(255,92,0,0.20),transparent_60%),radial-gradient(900px_450px_at_85%_30%,rgba(192,132,252,0.16),transparent_55%),radial-gradient(800px_420px_at_70%_90%,rgba(34,211,238,0.10),transparent_60%)]"
         />
-        <div className="mx-auto max-w-6xl px-4 pb-14 pt-14 sm:pb-20 sm:pt-20">
-          <div className="inline-flex items-center gap-2 rounded-full border border-white/10 bg-white/5 px-3 py-1 text-xs text-neutral-300">
-            <span className="h-1.5 w-1.5 rounded-full bg-[color:var(--accent)]" />
-            Dark humor. Clean interface.
-          </div>
+	        <div className="relative mx-auto max-w-6xl px-4 pb-14 pt-14 sm:pb-20 sm:pt-20">
+	          <div
+	            aria-hidden="true"
+	            className="pointer-events-none absolute -left-8 top-2 select-none text-[11rem] leading-none text-white/[0.04] [font-family:var(--font-instrument-serif)] italic sm:text-[14rem]"
+	          >
+	            »
+	          </div>
 
-          <h1 className="mt-7 text-balance font-[var(--font-space-grotesk)] text-4xl font-bold tracking-tight text-[color:var(--text)] sm:text-5xl">
-            Where bad decisions become great content.
-          </h1>
-          <p className="mt-5 max-w-2xl text-pretty text-lg leading-8 text-neutral-300">
-            idiot says is a charming, slightly irreverent comedy platform built for people
-            who cope by writing jokes. Tools, submissions, and satirical takes without the
-            corporate optimism.
-          </p>
+	          <div className="stagger-fade">
+	            <h1 className="text-balance [font-family:var(--font-instrument-serif)] italic text-5xl tracking-tight text-[color:var(--text)] sm:text-6xl lg:text-7xl">
+	              Where <span className="struck">bad decisions</span>{" "}
+	              <em className="not-italic [font-family:var(--font-dm-sans)] font-semibold">
+	                pivots
+	              </em>{" "}
+	              become great content.
+	            </h1>
+	            <p className="mt-6 max-w-2xl text-pretty text-lg leading-8 text-[color:var(--text-secondary)]">
+	              idiot says is a charmingly unhinged comedy platform for people who cope by
+	              writing jokes. Tools, submissions, and satirical takes — polished enough to
+	              share, messy enough to feel true.
+	            </p>
 
-          <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
-            <Link
-              href="/tools/linkedin-experience-creator"
-              className="inline-flex h-11 items-center justify-center rounded-xl bg-[color:var(--accent)] px-5 text-sm font-semibold text-black shadow-[0_8px_30px_rgba(249,115,22,0.25)] transition hover:brightness-110 focus:outline-none focus:ring-2 focus:ring-[color:var(--accent)]/40"
-            >
-              Try the LinkedIn Experience Creator
-            </Link>
-            <Link
-              href="/#tools"
-              className="inline-flex h-11 items-center justify-center rounded-xl border border-white/15 bg-white/5 px-5 text-sm font-semibold text-[color:var(--text)] transition hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-white/20"
-            >
-              Browse tools
-            </Link>
-          </div>
-
-          <div className="mt-10 grid gap-4 sm:grid-cols-3">
-            <div className="rounded-2xl border border-white/10 bg-[color:var(--bg-card)] p-5">
-              <p className="text-sm font-semibold text-neutral-200">Polished, not polite</p>
-              <p className="mt-1 text-sm leading-6 text-neutral-400">
-                Clever humor with a dinner-party filter.
-              </p>
-            </div>
-            <div className="rounded-2xl border border-white/10 bg-[color:var(--bg-card)] p-5">
-              <p className="text-sm font-semibold text-neutral-200">Tiny tools</p>
-              <p className="mt-1 text-sm leading-6 text-neutral-400">
-                For resumes, meetings, and coping mechanisms.
-              </p>
-            </div>
-            <div className="rounded-2xl border border-white/10 bg-[color:var(--bg-card)] p-5">
-              <p className="text-sm font-semibold text-neutral-200">Community submissions</p>
-              <p className="mt-1 text-sm leading-6 text-neutral-400">
-                Coming soon. Prepare your best worst story.
-              </p>
-            </div>
-          </div>
-        </div>
+	            <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
+	              <Link
+	                href="/tools/linkedin-experience-creator"
+	                className="inline-flex h-11 items-center justify-center rounded-xl bg-[color:var(--accent)] px-5 text-sm font-semibold text-black shadow-[0_10px_36px_rgba(255,92,0,0.28)] transition-transform duration-200 ease-out hover:brightness-110 hover:-translate-y-0.5 hover:-rotate-1 hover:skew-x-[-2deg] focus:outline-none focus:ring-2 focus:ring-[color:var(--accent)]/40 motion-reduce:transform-none motion-reduce:transition-none"
+	              >
+	                Try the LinkedIn Experience Creator
+	              </Link>
+	              <Link
+	                href="/#tools"
+	                className="inline-flex h-11 items-center justify-center rounded-xl border border-[color:var(--border)] bg-white/5 px-5 text-sm font-semibold text-[color:var(--text)] transition hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-white/20 motion-reduce:transition-none"
+	              >
+	                Browse tools
+	              </Link>
+	            </div>
+	          </div>
+	        </div>
       </section>
 
       <section id="tools" className="mx-auto max-w-6xl px-4 py-14">
         <div className="flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end">
           <div>
-            <h2 className="font-[var(--font-space-grotesk)] text-2xl font-bold tracking-tight text-[color:var(--text)]">
-              Tools
-            </h2>
-            <p className="mt-2 max-w-2xl text-sm leading-6 text-neutral-400">
-              A growing collection of small utilities for big feelings.
-            </p>
+	            <h2 className="text-balance [font-family:var(--font-instrument-serif)] italic text-3xl tracking-tight text-[color:var(--text)]">
+	              Tools for <span className="struck">coping</span> thriving
+	            </h2>
+	            <p className="mt-2 max-w-2xl text-sm leading-6 text-[color:var(--text-secondary)]">
+	              Small utilities for big feelings. Carefully typeset. Questionably motivated.
+	            </p>
           </div>
         </div>
 
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          {tools.map((tool) => {
-            const content = (
-              <>
-                <div className="flex items-start justify-between gap-4">
-                  <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-[color:var(--text)]">
-                    {tool.icon}
-                  </div>
-                  {tool.comingSoon ? (
-                    <span className="rounded-full border border-white/10 bg-white/5 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wide text-neutral-300">
-                      Coming soon
-                    </span>
-                  ) : null}
-                </div>
-                <h3 className="mt-4 text-base font-semibold text-[color:var(--text)]">
-                  {tool.title}
-                </h3>
-                <p className="mt-2 text-sm leading-6 text-neutral-400">
-                  {tool.description}
-                </p>
-                <div className="mt-5 flex items-center justify-between text-sm">
-                  <span className="font-semibold text-[color:var(--accent)]">
-                    {tool.comingSoon ? "Read more" : "Open tool"}
-                  </span>
-                  <span aria-hidden="true" className="text-neutral-500">
-                    →
-                  </span>
-                </div>
-              </>
-            );
+	          {tools.map((tool, index) => {
+	            const tiltClasses = [
+	              "hover:rotate-[-0.7deg]",
+	              "hover:rotate-[0.8deg]",
+	              "hover:rotate-[-0.4deg]",
+	            ];
 
-            const className =
-              "group relative rounded-2xl border border-white/10 bg-[color:var(--bg-card)] p-6 transition hover:border-white/15 hover:bg-white/[0.06] focus-within:ring-2 focus-within:ring-[color:var(--accent)]/30";
+	            const isFeatured = tool.href === "/tools/linkedin-experience-creator";
 
-            if (tool.comingSoon || !tool.href) {
-              return (
-                <div key={tool.title} className={className} title="Coming soon">
-                  <div aria-hidden="true" className="pointer-events-none absolute inset-0 rounded-2xl opacity-0 group-hover:opacity-100 transition" />
-                  {content}
-                </div>
-              );
-            }
+	            const content = (
+	              <>
+	                <div
+	                  aria-hidden="true"
+	                  className={`absolute inset-x-0 top-0 h-0.5 rounded-t-2xl ${tool.comingSoon ? "bg-white/10" : "bg-[color:var(--accent)]"}`}
+	                />
+	                <div className="flex items-start justify-between gap-4">
+	                  <div className="inline-flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/5 text-[color:var(--text)]">
+	                    {tool.icon}
+	                  </div>
+	                  {tool.comingSoon ? (
+	                    <span className="rounded-full border border-white/10 bg-white/5 px-2.5 py-1 text-[11px] font-semibold uppercase tracking-wide text-neutral-300">
+	                      Coming soon
+	                    </span>
+	                  ) : null}
+	                </div>
+	                <h3 className="mt-4 text-base font-semibold text-[color:var(--text)]">
+	                  {tool.title}
+	                </h3>
+	                <p className="mt-2 text-sm leading-6 text-[color:var(--text-secondary)]">
+	                  {tool.description}
+	                </p>
+	                <div className="mt-5 flex items-center justify-between text-sm">
+	                  <span
+	                    className={`font-semibold ${tool.comingSoon ? "text-neutral-500" : "text-[color:var(--accent)]"}`}
+	                  >
+	                    {tool.comingSoon ? "Coming soon" : "Open tool"}
+	                  </span>
+	                  {!tool.comingSoon ? (
+	                    <span aria-hidden="true" className="text-neutral-500">
+	                      →
+	                    </span>
+	                  ) : null}
+	                </div>
+	              </>
+	            );
 
-            return (
-              <Link
-                key={tool.title}
-                href={tool.href}
-                className={className}
-                aria-label={`Open ${tool.title}`}
-              >
-                {content}
-              </Link>
-            );
-          })}
+	            const baseClassName =
+	              "group relative rounded-2xl border border-[color:var(--border)] bg-[color:var(--bg-card)] p-6 focus-within:ring-2 focus-within:ring-[color:var(--accent)]/30";
+
+	            const interactiveClassName = `transition duration-200 ease-out will-change-transform hover:border-[color:var(--border-hover)] hover:bg-[color:var(--bg-card-hover)] hover:-translate-y-0.5 hover:shadow-[0_18px_55px_rgba(0,0,0,0.55)] ${tiltClasses[index % tiltClasses.length]} motion-reduce:transform-none motion-reduce:transition-none`;
+
+	            const featuredClassName =
+	              "lg:col-span-2 overflow-hidden ring-1 ring-[color:var(--accent)]/20 before:absolute before:inset-0 before:pointer-events-none before:bg-[radial-gradient(800px_400px_at_15%_25%,rgba(34,211,238,0.14),transparent_55%),radial-gradient(900px_450px_at_85%_35%,rgba(255,92,0,0.14),transparent_55%)]";
+
+	            if (tool.comingSoon || !tool.href) {
+	              return (
+	                <div
+	                  key={tool.title}
+	                  className={`${baseClassName} opacity-55`}
+	                  title="Coming soon"
+	                >
+	                  <div className="relative z-10">{content}</div>
+	                </div>
+	              );
+	            }
+
+	            return (
+	              <Link
+	                key={tool.title}
+	                href={tool.href}
+	                className={`${baseClassName} ${interactiveClassName} ${isFeatured ? featuredClassName : ""}`}
+	                aria-label={`Open ${tool.title}`}
+	              >
+	                <div className="relative z-10">{content}</div>
+	              </Link>
+	            );
+	          })}
         </div>
       </section>
 
       <section className="mx-auto max-w-6xl px-4 pb-16">
-        <div className="rounded-2xl border border-white/10 bg-[color:var(--bg-card)] p-7 sm:p-10">
-          <h2 className="font-[var(--font-space-grotesk)] text-2xl font-bold tracking-tight text-[color:var(--text)]">
-            Got something funny? Share it with us.
-          </h2>
-          <p className="mt-3 max-w-2xl text-sm leading-6 text-neutral-400">
-            Soon you’ll be able to submit funny stories, images, and links. For now, enjoy
-            the tools and practice writing your apology to the internet.
-          </p>
+	        <div className="relative overflow-hidden rounded-2xl border border-[color:var(--border)] bg-[color:var(--bg-card)] p-7 sm:p-10">
+	          <div aria-hidden="true" className="absolute inset-x-0 top-0 h-0.5 bg-[color:var(--accent-3)]" />
+	          <h2 className="text-2xl tracking-tight text-[color:var(--text)] [font-family:var(--font-marker)] sm:text-3xl">
+	            Got something funny?{" "}
+	            <span className="relative inline-block after:absolute after:left-0 after:-bottom-1 after:h-[3px] after:w-full after:bg-[color:var(--accent)]/25 after:rotate-[-1deg]">
+	              Send it.
+	            </span>
+	          </h2>
+	          <p className="mt-4 max-w-2xl text-sm leading-6 text-[color:var(--text-secondary)]">
+	            Soon you’ll be able to submit stories, images, and links. For now, enjoy the
+	            tools and practice writing your apology to the internet.
+	          </p>
           <button
             type="button"
             disabled
             title="Coming soon"
-            className="mt-7 inline-flex h-11 cursor-not-allowed items-center justify-center rounded-xl border border-white/10 bg-white/5 px-5 text-sm font-semibold text-neutral-500"
+	            className="mt-7 inline-flex h-11 cursor-not-allowed items-center justify-center rounded-xl border border-[color:var(--border)] bg-white/5 px-5 text-sm font-semibold text-neutral-500"
           >
-            Sign in to submit
+	            Coming soon — for now, just judge silently
           </button>
         </div>
       </section>

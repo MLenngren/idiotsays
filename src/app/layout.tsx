@@ -1,20 +1,28 @@
 import type { Metadata } from "next";
-import { Inter, Permanent_Marker, Space_Grotesk } from "next/font/google";
+import { DM_Mono, DM_Sans, Instrument_Serif, Permanent_Marker } from "next/font/google";
 import "./globals.css";
 
 import SiteFooter from "@/components/site-footer";
 import SiteHeader from "@/components/site-header";
 
-const inter = Inter({
+const instrumentSerif = Instrument_Serif({
   subsets: ["latin"],
-  variable: "--font-inter",
+  variable: "--font-instrument-serif",
+  weight: "400",
+  style: ["normal", "italic"],
   display: "swap",
 });
 
-const spaceGrotesk = Space_Grotesk({
+const dmSans = DM_Sans({
   subsets: ["latin"],
-  variable: "--font-space-grotesk",
-  weight: ["700"],
+  variable: "--font-dm-sans",
+  display: "swap",
+});
+
+const dmMono = DM_Mono({
+  subsets: ["latin"],
+  variable: "--font-dm-mono",
+  weight: ["300", "400", "500"],
   display: "swap",
 });
 
@@ -65,9 +73,12 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${inter.variable} ${spaceGrotesk.variable} ${permanentMarker.variable} h-full scroll-smooth antialiased`}
+      className={`${instrumentSerif.variable} ${dmSans.variable} ${dmMono.variable} ${permanentMarker.variable} h-full scroll-smooth antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-[color:var(--bg)] text-[color:var(--text)] font-sans">
+      <body
+        id="top"
+        className="min-h-full flex flex-col bg-[color:var(--bg)] text-[color:var(--text)] font-sans"
+      >
         <SiteHeader />
         {children}
         <SiteFooter />
