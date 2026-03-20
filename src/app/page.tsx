@@ -242,17 +242,15 @@ export default function Home() {
 	            </span>
 	          </h2>
 	          <p className="mt-4 max-w-2xl text-sm leading-6 text-[color:var(--text-secondary)]">
-	            Soon you’ll be able to submit stories, images, and links. For now, enjoy the
-	            tools and practice writing your apology to the internet.
+		            Sign in to submit stories, images, links, or tool ideas. Your submissions will
+		            show up here once they’re approved.
 	          </p>
-          <button
-            type="button"
-            disabled
-            title="Coming soon"
-	            className="mt-7 inline-flex h-11 cursor-not-allowed items-center justify-center rounded-xl border border-[color:var(--border)] bg-white/5 px-5 text-sm font-semibold text-neutral-500"
-          >
-	            Coming soon — for now, just judge silently
-          </button>
+		          <Link
+		            href="/auth/sign-in"
+		            className="mt-7 inline-flex h-11 items-center justify-center rounded-xl bg-[color:var(--accent)] px-5 text-sm font-semibold text-black shadow-[0_10px_36px_rgba(255,92,0,0.22)] transition hover:brightness-110 focus:outline-none focus:ring-2 focus:ring-[color:var(--accent)]/40"
+		          >
+		            Sign in to submit
+		          </Link>
         </div>
       </section>
     </main>
