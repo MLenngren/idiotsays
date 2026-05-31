@@ -43,7 +43,7 @@ export default function OpengraphImage() {
             maxWidth: 980,
           }}
         >
-          Where bad decisions become great content.
+          Currently between bad decisions. Something funny is on the way.
         </div>
         <div style={{ marginTop: 28, fontSize: 22, color: "#737373" }}>
           idiotsays.com
