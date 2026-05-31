@@ -40,14 +40,14 @@ export const metadata: Metadata = {
     template: "%s · idiot says",
   },
   description:
-    "A charmingly unhinged comedy platform. Tools, submissions, and satirical takes — polished, slightly edgy, and very online.",
+    "Coming soon. Currently between bad decisions. Something funny is on the way.",
   alternates: {
     canonical: "/",
   },
   openGraph: {
     title: "idiot says",
     description:
-      "Where bad decisions become great content. Tools, submissions, and satirical takes — polished, slightly edgy, and very online.",
+      "Coming soon. Currently between bad decisions. Something funny is on the way.",
     url: "/",
     siteName: "idiot says",
     locale: "en_US",
@@ -57,7 +57,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "idiot says",
     description:
-      "Where bad decisions become great content. Tools, submissions, and satirical takes — polished, slightly edgy, and very online.",
+      "Coming soon. Currently between bad decisions. Something funny is on the way.",
   },
   robots: {
     index: true,
